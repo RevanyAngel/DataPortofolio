@@ -1,0 +1,430 @@
+/* ======== RESET & VARIABEL CSS ======== */
+:root {
+    /* Warna */
+    --primary-color: #007bff; /* Biru sebagai aksen */
+    --primary-hover: #0056b3;
+    --text-dark: #212529;
+    --text-light: #6c757d;
+    --bg-light: #f8f9fa;
+    --bg-white: #ffffff;
+    --border-color: #dee2e6;
+    
+    /* Tipografi */
+    --font-family: 'Poppins', sans-serif;
+    
+    /* Lain-lain */
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    --border-radius: 8px;
+    --header-height: 70px;
+}
+
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Efek scrolling halus */
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+    /* Memberi padding atas seukuran header */
+    padding-top: var(--header-height); 
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+a:hover {
+    color: var(--primary-hover);
+}
+
+/* ======== UTILITIES & CONTAINER ======== */
+.container {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.section {
+    padding: 5rem 0;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.section-description {
+    font-size: 1.1rem;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 3rem auto;
+    color: var(--text-light);
+}
+
+.section-description2 {
+    font-size: 0.8rem;
+    text-align: center;
+    max-width: 700px;
+    margin: 1rem auto 0 auto;
+    color: var(--text-light);
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--bg-white);
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--primary-hover);
+    color: var(--bg-white);
+}
+
+/* ======== HEADER & NAVIGASI ======== */
+.header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background-color: var(--bg-white);
+    box-shadow: var(--shadow);
+    height: var(--header-height);
+}
+
+.header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.nav-menu {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-light);
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active-link { /* Untuk penanda link aktif */
+    color: var(--primary-color);
+}
+
+.nav-toggle {
+    font-size: 1.5rem;
+    color: var(--text-dark);
+    cursor: pointer;
+    display: none; /* Sembunyikan di desktop */
+}
+
+/* ======== HERO / HOME ======== */
+.hero {
+    background-color: var(--bg-white);
+    min-height: calc(100vh - var(--header-height));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.hero-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 1.5rem auto;
+    border: 5px solid var(--primary-color);
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    font-weight: 300;
+    color: var(--text-light);
+    margin-bottom: 2rem;
+}
+
+/* ======== TENTANG SAYA ======== */
+.about-container {
+    text-align: center;
+}
+.about-container .section-description {
+    color: var(--text-dark); /* Teks deskripsi lebih gelap */
+}
+
+/* ======== PROYEK (VERSI SLIDER) ======== */
+#projects .container {
+    position: relative; /* Diperlukan untuk memposisikan panah */
+    /* Hapus padding agar slider bisa mepet ke tepi layar */
+    max-width: 1200px; /* Sedikit lebih lebar untuk slider */
+}
+
+.project-slider-wrapper {
+    position: relative;
+    width: 100%;
+    overflow-x: auto; /* Mengaktifkan scroll horizontal */
+    scroll-snap-type: x mandatory; /* Kunci CSS: membuat scroll 'snap' ke kartu */
+    scroll-behavior: smooth; /* Efek scroll halus untuk JS */
+    
+    /* Sembunyikan scrollbar bawaan browser */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE/Edge */
+}
+.project-slider-wrapper::-webkit-scrollbar {
+    display: none; /* Chrome/Safari */
+}
+
+.project-grid {
+    /* UBAH dari grid ke flex */
+    display: flex;
+    flex-wrap: nowrap; /* Sangat penting: jangan pindah baris */
+    gap: 2rem;
+    
+    /* Beri padding di dalam slider agar kartu pertama/terakhir tidak mepet */
+    padding: 1rem 3rem; /* 3rem untuk memberi ruang bagi panah */
+}
+
+.project-card {
+    /* UBAH dari 1fr ke lebar tetap */
+    flex: 0 0 350px; /* (don't grow, don't shrink, basis 350px) */
+    
+    background-color: var(--bg-white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    scroll-snap-align: start; /* Kunci CSS: kartu akan 'snap' di awal */
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.project-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.project-content {
+    padding: 1.5rem;
+}
+
+.project-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.project-description {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.project-link {
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-right: 1rem;
+}
+
+.project-link i {
+    margin-left: 0.25rem;
+}
+
+/* STYLE BARU UNTUK PANAH */
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background-color: var(--bg-white);
+    color: var(--text-dark);
+    border: 2px solid var(--border-color);
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.slider-arrow:hover {
+    background-color: var(--primary-color);
+    color: var(--bg-white);
+    border-color: var(--primary-color);
+}
+
+#scroll-left {
+    left: 0.5rem; /* Jarak dari kiri */
+}
+
+#scroll-right {
+    right: 0.5rem; /* Jarak dari kanan */
+}
+
+/* ======== KONTAK ======== */
+#contact {
+    background-color: var(--bg-white);
+}
+
+.contact-container {
+    text-align: center;
+}
+
+.social-links {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.social-link {
+    font-size: 2.5rem;
+    color: var(--text-dark);
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-link:hover {
+    color: var(--primary-color);
+    transform: scale(1.1);
+}
+
+/* ======== FOOTER ======== */
+.footer {
+    background-color: var(--text-dark);
+    color: var(--bg-light);
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+/* ======== RESPONSIVE WEB DESIGN (Media Queries) ======== */
+
+/* Tampilan Tablet (Medium) */
+@media (max-width: 992px) {
+    /* Ganti aturan .project-grid yang lama */
+    .project-card {
+        flex-basis: 320px; /* Sedikit lebih kecil di tablet */
+    }
+    .project-grid {
+         gap: 1.5rem;
+         padding: 1rem 2.5rem; /* Kurangi padding */
+    }
+}
+
+/* Tampilan Mobile (Small) */
+@media (max-width: 768px) {
+    /* ... (kode menu mobile Anda biarkan saja) ... */
+
+    /* Ganti aturan .project-grid yang lama */
+    .project-grid {
+        gap: 1rem;
+        padding: 0.5rem 1rem; /* Padding minimal di mobile */
+    }
+    .project-card {
+        flex-basis: 280px; /* Buat kartu lebih kecil agar pas di mobile */
+    }
+
+    .slider-arrow {
+        /* Di mobile, swipe lebih natural. Kita sembunyikan panah. */
+        display: none; 
+    }
+
+    /* Kembalikan padding container di mobile karena panah hilang */
+    #projects .container {
+         padding-left: 0;
+         padding-right: 0;
+    }
+}
+    
+    /* Kelas 'show-menu' akan ditambahkan via JS */
+    .nav-menu.show-menu {
+        left: 0;
+    }
+
+    .nav-menu li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nav-link {
+        display: block;
+        padding: 1rem 0;
+        color: var(--text-dark);
+        font-size: 1.1rem;
+    }
+    
+    .nav-link:hover,
+    .nav-link.active-link {
+        background-color: var(--bg-light);
+        color: var(--primary-color);
+    }
+
+    /* Ukuran font */
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .project-grid {
+        /* 1 kolom di mobile */
+        grid-template-columns: 1fr;
+    }

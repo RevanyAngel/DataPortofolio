@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revany Angel's Portofolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="container">
+            <!-- <a href="#home" class="nav-logo">Revany Angel Pursan Septriariel</a> -->
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#projects" class="nav-link">Proyek</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section hero" id="home">
+            <div class="container hero-content">
+                <img src="image/2.jpg" alt="Foto Profil" class="hero-img">
+                <h1 class="hero-title">Revany Angel Pursan Septriariel</h1>
+                <p class="hero-subtitle">Data Entry Operator</p>
+                <a href="#projects" class="btn">Lihat Proyek Saya</a>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container about-container">
+                <h2 class="section-title">Tentang Saya</h2>
+                <p class="section-description">
+                    Saya adalah seorang freelance data entry operator yang berpengalaman dalam mengolah dan mengelola data secara akurat dan efisien. Saya telah membantu berbagai klien dalam memproses ratusan hingga ribuan data dengan ketelitian dan kecepatan kerja yang konsisten. 
+                </p>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="container">
+                <h2 class="section-title">Proyek Terbaru</h2>
+                
+                <div class="project-slider-wrapper">
+
+                    <div class="project-grid" id="project-grid-container">
+                        
+                        <div class="project-card">
+                            <img src="image/p1.jpg" alt="Screenshot Proyek 1" class="project-img">
+                            <div class="project-content">
+                                <h3 class="project-title">Database PTS Se-Indonesia</h3>
+                                <p class="project-description">Mencari dan mengumpulkan data informasi PTS seluruh indonesia yang mencakup nama, provinsi, dan data rektor.</p>
+                                <a class="project-link" target="_blank">2455 row data</a>
+                                <a href="https://docs.google.com/spreadsheets/d/18XPTrOeJQYvgebIbL7ZuQnAlSwBvLlfkFVylfw3keUA/edit?usp=sharing" class="project-link" target="_blank">Lihat<i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        
+                        <div class="project-card">
+                            <img src="image/p2.jpg" alt="Screenshot Proyek 2" class="project-img">
+                            <div class="project-content">
+                                <h3 class="project-title">Data Perusahaan Indonesia</h3>
+                                <p class="project-description">Mengumpulkan data informasi dari linkedin tentang perusahaan yang ada di indonesia yang mencakup nama, domisili, skala, bidang, kontak, dll.</p>
+                                <a class="project-link" target="_blank">1750 row data</a>
+                                <a href="https://docs.google.com/spreadsheets/d/1TcFWalYAvp_0tWKXD737Qe5twnm_RE6PyH2u077MfYc/edit?usp=sharing" class="project-link" target="_blank">Lihat<i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        
+                        <div class="project-card">
+                            <img src="image/p3.jpg" alt="Screenshot Proyek 3" class="project-img">
+                            <div class="project-content">
+                                <h3 class="project-title">Data Saham Perusahaan Global</h3>
+                                <p class="project-description">Mencari dan memasukkan data informasi saham perusahaan global untuk kebutuhan analisis saham perusahaan.</p>
+                                <a class="project-link" target="_blank">580 row data</a>
+                                <a href="https://docs.google.com/spreadsheets/d/1zgdnIXjVqM2tc6VjXDdhXQOLwemuMseeLLBRdbL8O5Q/edit?usp=sharing" class="project-link" target="_blank">Lihat<i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <img src="image/p4.jpg" alt="Screenshot Proyek 4" class="project-img">
+                            <div class="project-content">
+                                <h3 class="project-title">Data UMKM Bali</h3>
+                                <p class="project-description">Mencari dan memasukkan data informasi UMKM Bali yang mencakup nama, jenis, alamat, kontak, dll untuk kebutuhan analisis pasar dan riset.</p>
+                                <a class="project-link" target="_blank">300 row data</a>
+                                <a href="https://docs.google.com/spreadsheets/d/1iUmEKQHCkne8t-MRyNC88CJwg_UMsC5amozGhIPn0sc/edit?usp=sharing" class="project-link" target="_blank">Lihat<i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+                <button class="slider-arrow" id="scroll-left" aria-label="Proyek sebelumnya">
+                        <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <button class="slider-arrow" id="scroll-right" aria-label="Proyek selanjutnya">
+                        <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="container contact-container">
+                <h2 class="section-title">Hubungi Saya</h2>
+                <p class="section-description">
+                    Tertarik untuk bekerja sama? Saya selalu terbuka untuk diskusi proyek baru dan yang lainnya. 
+                </p>
+                <!-- <p class="section-description2">
+                    Jangan ragu untuk menghubungi saya melalui email atau media sosial di bawah ini.
+                </p> -->
+                <div class="social-links">
+                    <a href="mailto:revanyangel18@gmail.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://github.com/RevanyAngel" class="social-link" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/revany-angel" class="social-link" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://instagram.com/revanyangel" class="social-link" target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <!-- <p>&copy; <span id="year"></span> [Nama Anda]. Dibuat dengan <i class="fas fa-heart" style="color: #e25555;"></i>.</p> -->
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
